@@ -20,8 +20,8 @@ android {
         applicationId = "com.simoesctt.cttnssolver"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "0.4.0"
+        versionCode = 2
+        versionName = "0.4.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
