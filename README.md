@@ -195,3 +195,15 @@ GPL-3.0-or-later. See [LICENSE](LICENSE).
 The choice of GPL is not incidental. This is scientific software whose
 value is in its verifiability. Anyone who uses it, modifies it, or
 distributes it must be able to read and re-run the source.
+
+## Install
+
+- **APK from Releases:** download the APK attached to a release on the
+  [Releases page](../../releases) and open it on your Android device
+  (allow installation from your browser/file manager when prompted).
+  CI-built APKs are unsigned (release build) or debug-signed (fallback) —
+  no signing key is stored in CI — so sign with your own key before
+  redistributing if needed.
+- **Build from source:** requires JDK 17 and the Android SDK; run
+  `./gradlew assembleDebug` (or `gradle assembleDebug` if no wrapper is
+  present) and install `app/build/outputs/apk/debug/app-debug.apk`.
