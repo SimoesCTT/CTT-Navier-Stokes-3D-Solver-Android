@@ -20,8 +20,8 @@ android {
         applicationId = "com.simoesctt.cttnssolver"
         minSdk = 26
         targetSdk = 34
-        versionCode = 2
-        versionName = "0.4.1"
+        versionCode = 3
+        versionName = "0.4.2"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -50,7 +50,7 @@ android {
                 "proguard-rules.pro"
             )
             if (keystorePropsFile.exists()) {
-                signingConfig = signingConfigs.getByName("release")
+                if (keystorePropsFile.exists()) signingConfig = signingConfigs.getByName("release")
             }
         }
     }
