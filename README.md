@@ -1,5 +1,11 @@
 # CTT NS Solver
 
+
+<!-- payhip-funnel -->
+> **▶ Get CTT Navier-Stokes Solver ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/Vh5Zu?utm_source=github&utm_medium=readme&utm_campaign=CTT-Navier-Stokes-3D-Solver-Android) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 A free, open-source, fully on-device Android app that runs a spectral
 solver for the 3D incompressible Navier–Stokes equations in the
 Convergent Time Theory (CTT) formulation, and visualizes the vorticity
